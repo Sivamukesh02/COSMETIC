@@ -1,0 +1,313 @@
+/* Hero - Deep Burgundy background, Pale Pine Green text */
+
+/* Full hero box (full screen, goes behind the navbar) */
+.hero {
+    background-color: #650018;
+    color: #E6F1E2;
+    height: 100vh;
+    min-height: 650px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+/* Box that holds the girl image (keeps it in the center) */
+.hero-girl-box {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 1;
+}
+
+/* Girl image */
+.hero-girl {
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Left content area */
+.hero-left {
+    width: 40%;
+    padding: 100px 0 120px 60px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Big heading */
+.hero-title {
+    font-family: 'Playfair Display', serif; /* change to your Google font name */
+    font-size: 58px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0 0 20px 0;
+}
+
+/* Small paragraph */
+.hero-text {
+    font-family: 'Poppins', sans-serif; /* change to your Google font name */
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 380px;
+    margin: 0 0 30px 0;
+}
+
+/* Buttons row */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+/* Filled button */
+.btn-fill {
+    background-color: #E6F1E2;
+    color: #650018;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    border: 2px solid #E6F1E2;
+    border-radius: 30px;
+    padding: 12px 26px;
+    cursor: pointer;
+}
+
+/* Outline button */
+.btn-outline {
+    background-color: transparent;
+    color: #E6F1E2;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    border: 2px solid #E6F1E2;
+    border-radius: 30px;
+    padding: 12px 26px;
+    cursor: pointer;
+}
+
+/* Button hover */
+.btn-fill:hover {
+    background-color: #E8CDB0;
+    border-color: #E8CDB0;
+}
+
+.btn-outline:hover {
+    background-color: #E6F1E2;
+    color: #650018;
+}
+
+/* Right side area (features + product card) */
+.hero-right {
+    position: absolute;
+    right: 60px;
+    top: 110px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 3;
+}
+
+/* Features box */
+.features-box {
+    background-color: rgba(101, 0, 24, 0.7);
+    border: 1px solid rgba(230, 241, 226, 0.4);
+    border-radius: 15px;
+    padding: 15px 20px;
+}
+
+/* Each feature line */
+.feature-item {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+/* Product card */
+.product-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: rgba(101, 0, 24, 0.7);
+    border: 1px solid rgba(230, 241, 226, 0.4);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* Product image (lip image) */
+.product-img {
+    width: 110px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* Product text area */
+.product-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Product name */
+.product-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+}
+
+/* Product shade */
+.product-shade {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    margin: 0 0 15px 0;
+}
+
+/* Round arrow button */
+.product-arrow {
+    background-color: transparent;
+    color: #E6F1E2;
+    font-size: 18px;
+    width: 38px;
+    height: 38px;
+    border: 2px solid #E6F1E2;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.product-arrow:hover {
+    background-color: #E6F1E2;
+    color: #650018;
+}
+
+/* Bottom three cards row */
+.hero-cards {
+    position: absolute;
+    left: 60px;
+    bottom: 40px;
+    display: flex;
+    gap: 15px;
+    z-index: 3;
+}
+
+/* Each small card */
+.hero-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(101, 0, 24, 0.7);
+    border: 1px solid rgba(230, 241, 226, 0.4);
+    border-radius: 15px;
+    padding: 8px 16px 8px 8px;
+}
+
+/* Small image inside card */
+.card-img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Card name */
+.card-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Big website name at bottom right */
+.hero-brand {
+    position: absolute;
+    left: 62%;
+    bottom: 40px;
+    z-index: 3;
+}
+
+/* LIP - first line (starts on the dress) */
+.hero-brand-lip {
+    font-family: 'Playfair Display', serif; /* change to your Google font name */
+    font-size: 120px;
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: 4px;
+    color: #E6F1E2;
+    margin: 0;
+}
+
+/* GOLD - second line (starts from the middle of LIP) */
+.hero-brand-gold {
+    font-family: 'Playfair Display', serif; /* change to your Google font name */
+    font-size: 120px;
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: 4px;
+    color: #E8CDB0;
+    margin: 0 0 0 0.9em;
+}
+
+/* Medium screen - smaller name so it does not touch the cards */
+@media (max-width: 1400px) {
+    .hero-brand {
+        left: 66%;
+    }
+
+    .hero-brand-lip,
+    .hero-brand-gold {
+        font-size: 80px;
+    }
+}
+
+/* Tablet and mobile screen */
+@media (max-width: 1000px) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+        padding: 100px 20px 30px 20px;
+        box-sizing: border-box;
+    }
+
+    .hero-girl-box {
+        opacity: 0.25;
+    }
+
+    .hero-left {
+        width: 100%;
+        padding: 0;
+    }
+
+    .hero-title {
+        font-size: 42px;
+    }
+
+    .hero-right {
+        position: static;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .hero-brand {
+        position: static;
+        margin-top: 20px;
+    }
+
+    .hero-brand-lip,
+    .hero-brand-gold {
+        font-size: 60px;
+    }
+
+    .hero-cards {
+        position: static;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+}
